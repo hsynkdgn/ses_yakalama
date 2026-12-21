@@ -1,0 +1,37 @@
+# Ses/video verisi ve çıktılar git'e girmez
+data/raw/*
+data/wav/*
+output/*
+!data/README.md
+!output/README.md
+!data/raw/.gitkeep
+!data/wav/.gitkeep
+
+*.wav
+*.WAV
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.lrv
+*.LRV
+*.thm
+*.THM
+
+# MATLAB
+*.asv
+*.autosave
+*.mex*
+slprj/
+resources/project/
+*.mlappinstall
+*.mltbx
+
+# Office geçici dosyaları
+~$*
+.~lock.*
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+desktop.ini

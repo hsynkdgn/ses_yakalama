@@ -1,0 +1,13 @@
+function names = reviewColumnNames()
+%REVIEWCOLUMNNAMES İnceleme tablosunun sütun adları ve sırası (sözleşme).
+%
+%   Sütun eklerken ya da adı değiştirirken: writeReviewTable,
+%   readReviewTable, CLAUDE.md ve review-and-extract skill dosyasını da
+%   güncelleyin. Kullanıcının dolduracağı sütunlar: approve,
+%   label_override, start_override_s, end_override_s, notes.
+names = {'id', 'label', 'best_guess', 'confidence', 'start_hms', 'end_hms', ...
+         'duration_s', 'approve', 'label_override', 'start_override_s', ...
+         'end_override_s', 'notes', 'start_s', 'end_s', 'source_file', ...
+         'source_offset_s', 'source_offset_hms', 'level_dBFS', 'snr_dB', ...
+         'hf_ratio_dB', 'hf_lift_dB', 'rolloff_hz', 'recording', 'audio_file'};
+end
